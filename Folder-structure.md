@@ -36,7 +36,7 @@ Graphic: Graphic-related drawable/sprite use in everywhere?
 - UserInterfaceV2
 
 Components: Guess all small elements used in the base class will be placed into this folder.
-
+Drawable: class are drawable compared to parent folder. see `DrawableStoryboardAnimation`
 
 # Class 
 1. Abstract class should be in the root folder.
