@@ -32,8 +32,8 @@ Non-ruleset related folder(might only available in this ruleset):
 Graphic: Graphic-related drawable/sprite use in everywhere?
 - Containers:
 - Sprites:
-- UserInterface
-- UserInterfaceV2
+- UserInterface: UI Library
+- UserInterfaceV2: Newer UI Library
 
 Components: Guess all small elements used in the base class will be placed into this folder.
 Drawable: class are drawable compared to parent folder. see `DrawableStoryboardAnimation`
